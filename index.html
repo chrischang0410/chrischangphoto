@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Chris Chang — Photographer | 張至虔</title>
+<meta name="description" content="Chris Chang (張至虔), emotion-driven photographer based in Taiwan. Sports, live music, portraits and events, available worldwide.">
+<meta property="og:title" content="Chris Chang — Photographer">
+<meta property="og:description" content="Emotion-driven photography across sports, live music, portraits, and events.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://chrischangphoto.com/">
+<meta property="og:image" content="https://chrischangphoto.com/sports/c_13.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%23000'/%3E%3Ctext x='50' y='68' font-size='52' font-family='Arial' font-weight='900' fill='%23fff' text-anchor='middle'%3EC%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;800;900&family=Syncopate:wght@400;700&family=Noto+Sans+TC:wght@500;700;900&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:#0a0a09;color:#f2ecdf;font-family:'Archivo','Noto Sans TC',sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;background:none;border:none;color:inherit;cursor:pointer}
+header{position:sticky;top:0;z-index:50;background:#fff;color:#000;height:64px;display:flex;align-items:center;justify-content:center}
+.logo{font-weight:900;font-size:22px;letter-spacing:.18em;cursor:pointer;white-space:nowrap}
+.burger{position:absolute;right:18px;width:40px;height:40px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px}
+.burger span{display:block;width:24px;height:3px;background:#000;transition:.25s}
+.burger.open span:nth-child(1){transform:translateY(9px) rotate(45deg)}
+.burger.open span:nth-child(2){opacity:0}
+.burger.open span:nth-child(3){transform:translateY(-9px) rotate(-45deg)}
+nav.menu{position:absolute;top:64px;right:0;width:132px;max-width:100vw;background:#fff;color:#000;display:none;flex-direction:column;padding:10px 0 14px;box-shadow:0 14px 30px rgba(0,0,0,.25)}
+nav.menu.open{display:flex}
+nav.menu button{text-align:left;padding:11px 18px;display:flex;flex-direction:column;gap:3px}
+nav.menu .m-en{font-family:'Archivo',sans-serif;font-weight:800;font-size:.88rem;letter-spacing:.08em;color:#111}
+nav.menu .m-zh{font-family:'Noto Sans TC',sans-serif;font-weight:700;font-size:.72rem;letter-spacing:.3em;color:#777}
+nav.menu button:hover,nav.menu button.active{background:#f2ecdf}
+.menu-dim{position:fixed;top:64px;left:0;right:0;bottom:0;background:rgba(0,0,0,.45);opacity:0;visibility:hidden;transition:opacity .3s ease,visibility .3s;z-index:40}
+.menu-dim.show{opacity:1;visibility:visible}
+.view{display:none}
+.view.active{display:block;animation:fade .45s ease}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+.wall{columns:2;column-gap:4px}
+.wall figure{break-inside:avoid;margin:0 0 4px}
+.wall img{width:100%;height:auto;display:block}
+@media(min-width:900px){.wall{columns:3}}
+.top{display:block;margin:26px auto 34px;font-size:11px;font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:#999;padding:8px}
+.top:hover{color:#fff}
+.panel{position:relative;height:82vh;min-height:480px;overflow:hidden;cursor:pointer;border-bottom:4px solid #fff;-webkit-tap-highlight-color:transparent;user-select:none;-webkit-user-select:none;touch-action:pan-y}
+.panel img{width:100%;height:100%;object-fit:cover;display:block;pointer-events:none}
+.overlay{position:absolute;inset:0;background:rgba(0,0,0,.45);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;opacity:0;transition:opacity .25s;pointer-events:none}
+.panel.pressing .overlay{opacity:1}
+@media(max-width:760px){.panel-events{height:76svh;min-height:460px}}
+.ov-en{font-family:'Syncopate',sans-serif;font-weight:400;font-size:clamp(24px,6vw,44px);letter-spacing:.28em;text-indent:.28em;transform:scaleX(1.12);color:#fff}
+.ov-zh{font-weight:700;font-size:clamp(15px,3.4vw,20px);letter-spacing:.6em;text-indent:.6em;color:#fff}
+.gal-head{display:flex;align-items:baseline;gap:22px;padding:30px 22px 22px}
+.back{font-weight:800;font-size:14px;letter-spacing:.1em;color:#bbb}
+.back:hover{color:#fff}
+.gal-head h2{font-family:'Syncopate',sans-serif;font-weight:400;font-size:clamp(22px,5vw,36px);letter-spacing:.22em}
+.gal-head h2 span{font-family:'Noto Sans TC',sans-serif;font-weight:700;font-size:.55em;letter-spacing:.4em;color:#ccc}
+.page{max-width:880px;margin:0 auto;padding:0 24px 70px}
+.about-photo{width:100%;height:auto;display:block}
+.about-head{text-align:center;padding:44px 20px 8px}
+.about-head h2{font-weight:900;font-size:clamp(34px,8vw,58px);letter-spacing:.14em}
+.about-head .zh-name{font-weight:700;font-size:clamp(16px,4vw,21px);letter-spacing:.5em;text-indent:.5em;color:#ccc;margin-top:12px}
+.page p{font-size:clamp(17px,2.6vw,21px);line-height:1.75;font-weight:600;margin-top:26px}
+.page p.zh{font-weight:500;color:#ddd}
+.svc{border-top:2px solid #333;padding:34px 0 8px}
+.svc:first-child{border-top:none}
+.svc h3{font-weight:900;font-size:clamp(26px,6vw,40px);letter-spacing:.06em;text-transform:uppercase}
+.svc h3 span{font-size:.52em;letter-spacing:.35em;color:#bbb;font-weight:700}
+.page-title{font-weight:900;font-size:clamp(34px,8vw,56px);letter-spacing:.12em;text-transform:uppercase;padding:48px 0 10px}
+.contact-row{display:flex;justify-content:space-between;align-items:baseline;gap:18px;border-top:2px solid #333;padding:24px 0;flex-wrap:wrap}
+.contact-row .label{font-weight:900;letter-spacing:.14em;text-transform:uppercase;font-size:15px;color:#999}
+.contact-row .value{font-weight:800;font-size:clamp(17px,4.4vw,23px);word-break:break-all}
+a.contact-row:hover .value{text-decoration:underline}
+button.contact-row{width:100%;text-align:left}
+.icons{display:flex;gap:26px;justify-content:center;padding:44px 0 10px}
+.icons a,.icons button{width:46px;height:46px;border:2px solid #fff;border-radius:50%;display:flex;align-items:center;justify-content:center;transition:.2s}
+.icons a:hover,.icons button:hover{background:#fff;color:#000}
+.icons svg{width:21px;height:21px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.toast{position:fixed;left:50%;bottom:34px;transform:translateX(-50%) translateY(20px);background:#fff;color:#000;font-weight:800;padding:12px 22px;border-radius:999px;opacity:0;pointer-events:none;transition:.3s;z-index:99;font-size:14px}
+.toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+footer{text-align:center;color:#666;font-size:12px;font-weight:700;letter-spacing:.2em;padding:10px 20px 40px;text-transform:uppercase}
+
+/* Homepage wall mobile: single column */
+@media(max-width:760px){
+  .wall.home-wall{columns:1;column-gap:0}
+  .wall.home-wall figure{width:100%;margin:0 0 4px;aspect-ratio:4/5;overflow:hidden}
+  .wall.home-wall figure.land{aspect-ratio:3/2}
+  .wall.home-wall figure:first-child{aspect-ratio:auto;height:82svh}
+  .wall.home-wall img{width:100%;height:100%;object-fit:cover;display:block}
+  .wall.home-wall img.crop-head{object-position:center 8%}
+  .wall.home-wall img.crop-feet{object-position:center 100%}
+  .wall.home-wall figure.tall{aspect-ratio:2/3}
+}
+/* About/Services/Contact palette */
+#view-about,#view-services,#view-contact{background:#0a0a09;color:#f2ecdf}
+.about-head h2{color:#f2ecdf}
+.about-head .zh-name{color:#c4bba6}
+#view-about .page p,#view-about .page p.zh{color:#f2ecdf}
+.page-head{display:flex;align-items:center;gap:16px;padding:48px 0 10px}
+.page-head .num{color:#d3ae77;font-weight:900;font-size:clamp(18px,4vw,24px);letter-spacing:.1em}
+.page-head h2{font-weight:900;font-size:clamp(34px,8vw,56px);letter-spacing:.12em;text-transform:uppercase;color:#f2ecdf}
+.page-head .head-zh{font-family:'Noto Sans TC',sans-serif;font-weight:700;font-size:.85rem;letter-spacing:.35em;color:#948b76;display:flex;flex-direction:column;justify-content:center;gap:.35em;line-height:1.2;align-self:stretch}
+.svc{border-top:1px solid rgba(242,236,223,.22)}
+.svc .svc-num{color:#d3ae77;font-weight:800;font-size:1rem;letter-spacing:.08em;display:block;margin-bottom:8px}
+.svc h3{color:#f2ecdf}
+.svc h3 span{display:block;font-size:.45em;letter-spacing:.35em;color:#c4bba6;margin-top:6px}
+#view-services .page p{color:#f2ecdf}
+#view-services .page p.zh{color:#c4bba6}
+.contact-lead{font-size:clamp(19px,3vw,24px);font-weight:700;color:#f2ecdf;margin:14px 0 6px}
+.contact-lead-zh{font-family:'Noto Sans TC',sans-serif;font-weight:700;color:#c4bba6;letter-spacing:.12em;margin-bottom:30px}
+.contact-row{display:flex;flex-direction:column;align-items:flex-start;gap:14px;border-top:1px solid rgba(242,236,223,.22);padding:2rem 0}
+.contact-row:last-of-type{border-bottom:1px solid rgba(242,236,223,.22)}
+.contact-row .label{font-family:'Archivo',sans-serif;font-weight:900;font-size:clamp(2rem,9vw,3rem);letter-spacing:.06em;text-transform:uppercase;color:#f2ecdf;display:flex;align-items:baseline;gap:14px}
+.contact-row .label .l-zh{font-family:'Noto Sans TC',sans-serif;font-weight:700;font-size:.95rem;letter-spacing:.3em;color:#c4bba6}
+.contact-row .value{color:#c4bba6;font-size:clamp(1.15rem,5vw,1.5rem);font-weight:650;transition:color .2s;text-decoration:none}
+.contact-row:hover .value{color:#d3ae77;text-decoration:none}
+.icons{justify-content:flex-start;gap:18px}
+.icons a,.icons button{width:3.4rem;height:3.4rem;border:1px solid rgba(242,236,223,.22);color:#f2ecdf}
+.icons a:hover,.icons button:hover{background:none;color:#d3ae77;border-color:#d3ae77}
+footer{color:#948b76;text-transform:none;letter-spacing:.14em;text-align:left}
+footer .foot-gap{height:1.2em}
+
+/* Gallery lightbox */
+.gallery .wall figure{cursor:zoom-in}
+.lightbox{position:fixed;inset:0;z-index:200;background:rgba(5,5,5,.97);display:none;align-items:center;justify-content:center;touch-action:pan-y}
+.lightbox.open{display:flex}
+.lightbox img{max-width:100vw;max-height:100dvh;width:auto;height:auto;object-fit:contain;user-select:none;-webkit-user-select:none;-webkit-user-drag:none}
+.lb-btn{position:absolute;z-index:2;width:52px;height:52px;border-radius:50%;background:rgba(20,20,20,.55);color:#f2ecdf;font-size:30px;line-height:1;display:flex;align-items:center;justify-content:center}
+.lb-close{top:16px;right:16px;font-size:26px}
+.lb-prev{left:10px;top:50%;transform:translateY(-50%)}
+.lb-next{right:10px;top:50%;transform:translateY(-50%)}
+.lb-count{position:absolute;bottom:18px;left:50%;transform:translateX(-50%);color:#c4bba6;font-size:13px;font-weight:700;letter-spacing:.18em}
+body.lb-lock{overflow:hidden}
+</style>
+</head>
+<body>
+<header>
+  <div class="logo" data-go="home">CHRIS CHANG</div>
+  <button class="burger" id="burger" aria-label="Menu"><span></span><span></span><span></span></button>
+  <nav class="menu" id="menu">
+    <button data-go="home"><span class="m-en">Home</span><span class="m-zh">主頁</span></button>
+    <button data-go="works"><span class="m-en">Works</span><span class="m-zh">作品</span></button>
+    <button data-go="about"><span class="m-en">About</span><span class="m-zh">關於</span></button>
+    <button data-go="services"><span class="m-en">Services</span><span class="m-zh">服務</span></button>
+    <button data-go="contact"><span class="m-en">Contact</span><span class="m-zh">聯絡</span></button>
+  </nav>
+</header>
+<div class="menu-dim" id="menu-dim"></div>
+<div id="load-error" style="display:none;padding:60px 24px;text-align:center;font-weight:700;line-height:1.8">照片載入失敗，請重新整理頁面。<br>Failed to load photos. Please refresh.</div>
+
+<section class="view" id="view-home">
+  <div class="wall home-wall" id="home-wall"></div>
+  <button class="top" onclick="window.scrollTo({top:0,behavior:'smooth'})">Back to Top &uarr;</button>
+</section>
+
+<section class="view" id="view-works">
+  <div id="works-panels"></div>
+  <button class="top" onclick="window.scrollTo({top:0,behavior:'smooth'})">Back to Top &uarr;</button>
+</section>
+
+<section class="view gallery" id="view-sports">
+  <div class="gal-head"><button class="back" data-go="works">&larr; Works</button>
+  <h2>SPORTS <span>體育</span></h2></div>
+  <div class="wall" id="wall-sports"></div>
+  <button class="top" onclick="window.scrollTo({top:0,behavior:'smooth'})">Back to Top &uarr;</button>
+</section>
+<section class="view gallery" id="view-music">
+  <div class="gal-head"><button class="back" data-go="works">&larr; Works</button>
+  <h2>MUSIC <span>音樂</span></h2></div>
+  <div class="wall" id="wall-music"></div>
+  <button class="top" onclick="window.scrollTo({top:0,behavior:'smooth'})">Back to Top &uarr;</button>
+</section>
+<section class="view gallery" id="view-portrait">
+  <div class="gal-head"><button class="back" data-go="works">&larr; Works</button>
+  <h2>PORTRAIT <span>人像</span></h2></div>
+  <div class="wall" id="wall-portrait"></div>
+  <button class="top" onclick="window.scrollTo({top:0,behavior:'smooth'})">Back to Top &uarr;</button>
+</section>
+<section class="view gallery" id="view-events">
+  <div class="gal-head"><button class="back" data-go="works">&larr; Works</button>
+  <h2>EVENTS <span>活動</span></h2></div>
+  <div class="wall" id="wall-events"></div>
+  <button class="top" onclick="window.scrollTo({top:0,behavior:'smooth'})">Back to Top &uarr;</button>
+</section>
+
+<section class="view" id="view-about">
+  <img class="about-photo" src="about.jpg" alt="Chris Chang holding a camera on a mountain ridge">
+  <div class="about-head"><h2>CHRIS CHANG</h2><div class="zh-name">張至虔</div></div>
+  <div class="page">
+    <p>I'm Chris Chang, an emotion-driven photographer based in Taiwan. My work combines raw emotion, visual storytelling, and a cinematic eye across sports, live music, portraits, and events — capturing the tension before a moment unfolds, the release that follows, and the feeling that lingers long after it's over.</p>
+    <p>I'm drawn not only to what happens, but to what it feels like.</p>
+    <p class="zh">我是張至虔，一名以情緒與故事為創作核心的台灣攝影師。擅長透過真實情緒、視覺敘事與電影美學，記錄體育賽事、現場音樂、人像及活動中的每個瞬間——捕捉爆發前的張力、釋放時的情緒，以及瞬間過後仍未消散的餘韻。</p>
+    <p class="zh">因此我所追尋的不只是發生了什麼，而是那一刻帶來了什麼感受。</p>
+  </div>
+</section>
+
+<section class="view" id="view-services">
+  <div class="page">
+    <div class="page-head"><span class="num">02</span><h2>Services</h2><span class="head-zh"><span>服務</span><span>項目</span></span></div>
+    <div class="svc"><span class="svc-num">i.</span><h3>Sports <span>體育</span></h3><p>From the tension before the whistle to the emotions beyond the final score — capturing the human side of sport through stills and motion.</p><p class="zh">從哨聲響起前的張力，到終場比分之外的情緒，透過影像記錄運動中最真實的一面</p></div>
+<div class="svc"><span class="svc-num">ii.</span><h3>Live Music <span>現場音樂</span></h3><p>Where sound, light, and emotion collide — translating the energy and atmosphere of live music into cinematic imagery.</p><p class="zh">在聲音、光影與情緒交織的瞬間，將現場音樂的能量與氛圍轉化為具有電影感的影像</p></div>
+<div class="svc"><span class="svc-num">iii.</span><h3>Portrait <span>人像</span></h3><p>Personal and creative portraits that reveal individuality, authentic emotions, and the stories behind each person through cinematic visual storytelling.</p><p class="zh">個人寫真與創意人像攝影，透過電影美學與視覺敘事，呈現人物的獨特性、真實情緒，以及每個人背後的故事</p></div>
+<div class="svc"><span class="svc-num">iv.</span><h3>Events <span>活動</span></h3><p>Photography for events, ceremonies, and gatherings — capturing genuine interactions, fleeting moments, and the atmosphere that makes each occasion unique.</p><p class="zh">活動、典禮及聚會的平面紀錄，捕捉真實互動、稍縱即逝的瞬間，以及每場活動獨有的氛圍</p></div>
+  </div>
+</section>
+
+<section class="view" id="view-contact">
+  <div class="page">
+    <div class="page-head"><span class="num">03</span><h2>Contact</h2><span class="head-zh"><span>聯絡</span><span>方式</span></span></div>
+    <p class="contact-lead">For commissions and enquiries, anywhere in the world.</p>
+    <p class="contact-lead-zh">全球委託與詢問，歡迎聯絡</p>
+    <a class="contact-row" href="mailto:a0982146493@gmail.com"><span class="label">EMAIL<span class="l-zh">信箱</span></span><span class="value">a0982146493@gmail.com</span></a>
+    <a class="contact-row" href="https://instagram.com/chris_chang0410" target="_blank" rel="noopener"><span class="label">INSTAGRAM<span class="l-zh">社群</span></span><span class="value">@chris_chang0410</span></a>
+    <a class="contact-row" href="https://wa.me/886987668361" target="_blank" rel="noopener"><span class="label">WHATSAPP<span class="l-zh">訊息</span></span><span class="value">+886 987 668 361</span></a>
+    <button class="contact-row" id="wechat-row"><span class="label">WECHAT<span class="l-zh">微信</span></span><span class="value">chrischang0410</span></button>
+    <div class="icons">
+      <a href="https://instagram.com/chris_chang0410" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".6" fill="currentColor"/></svg></a>
+      <button id="wechat-icon" aria-label="WeChat — copy ID"><svg viewBox="0 0 24 24"><path d="M21 11.5a8.5 8.5 0 0 1-12.4 7.5L3 21l2-5.6A8.5 8.5 0 1 1 21 11.5z"/><circle cx="8.5" cy="10.5" r=".6" fill="currentColor"/><circle cx="12.5" cy="10.5" r=".6" fill="currentColor"/><circle cx="16.5" cy="10.5" r=".6" fill="currentColor"/></svg></button>
+      <a href="mailto:a0982146493@gmail.com" aria-label="Email"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></a>
+      <a href="https://wa.me/886987668361" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24"><path d="M21 11.5a8.5 8.5 0 0 1-12.4 7.5L3 21l2-5.6A8.5 8.5 0 1 1 21 11.5z"/><path d="M9 9.5c.5 2.5 3 5 5.5 5.5l1-1.5 2.5 1c-.3 1.5-1.5 2.5-3 2.3C10.5 16.3 7.7 13.5 7.2 9c-.2-1.5.8-2.7 2.3-3l1 2.5z" fill="currentColor" stroke="none"/></svg></a>
+    </div>
+  </div>
+</section>
+
+<footer><div>© Chris Chang 張至虔</div><div class="foot-gap"></div><div>Taiwan — Worldwide 台灣 — 全球</div></footer>
+<div class="toast" id="toast">WeChat ID copied</div>
+
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Photo viewer">
+  <img id="lb-img" alt="Chris Chang photography">
+  <button class="lb-btn lb-close" id="lb-close" aria-label="Close">&times;</button>
+  <button class="lb-btn lb-prev" id="lb-prev" aria-label="Previous photo">&#8249;</button>
+  <button class="lb-btn lb-next" id="lb-next" aria-label="Next photo">&#8250;</button>
+  <div class="lb-count" id="lb-count"></div>
+</div>
+<script>
+const views = document.querySelectorAll('.view');
+const menu = document.getElementById('menu');
+const burger = document.getElementById('burger');
+const menuDim = document.getElementById('menu-dim');
+function closeMenu(){menu.classList.remove('open');burger.classList.remove('open');menuDim.classList.remove('show');}
+function show(name) {
+  views.forEach(v => v.classList.toggle('active', v.id === 'view-' + name));
+  document.querySelectorAll('nav.menu button').forEach(b => b.classList.toggle('active', b.dataset.go === name));
+  closeMenu();
+  window.scrollTo(0, 0);
+  if (location.hash !== '#' + name) history.replaceState(null, '', '#' + name);
+}
+document.querySelectorAll('[data-go]').forEach(el => {
+  if (el.classList.contains('panel')) return;
+  el.addEventListener('click', () => show(el.dataset.go));
+});
+
+function sizeMenu(){try{const logo=document.querySelector('.logo');const node=logo.firstChild;const r=document.createRange();r.setStart(node,9);r.setEnd(node,10);const left=r.getBoundingClientRect().left;const w=window.innerWidth-left;if(w>0)menu.style.width=w+'px';}catch(e){}}
+window.addEventListener('resize',sizeMenu);sizeMenu();if(document.fonts&&document.fonts.ready)document.fonts.ready.then(sizeMenu);
+burger.addEventListener('click', e => {
+  e.stopPropagation();
+  sizeMenu();
+  const open = menu.classList.toggle('open');
+  burger.classList.toggle('open', open);
+  menuDim.classList.toggle('show', open);
+});
+menuDim.addEventListener('click', closeMenu);
+document.addEventListener('click', e => {
+  if (!menu.contains(e.target)) closeMenu();
+});
+// Works panels: press-and-hold previews title (stays while sliding), quick tap opens
+function bindPanels(){
+document.querySelectorAll('.panel').forEach(panel => {
+  let startT = 0, startX = 0, startY = 0, moved = 0;
+  const down = (x, y) => { startT = Date.now(); startX = x; startY = y; moved = 0; panel.classList.add('pressing'); };
+  const move = (x, y) => { moved = Math.max(moved, Math.hypot(x - startX, y - startY)); };
+  const up = () => {
+    const dt = Date.now() - startT;
+    panel.classList.remove('pressing');
+    if (dt < 350 && moved < 12) show(panel.dataset.go);
+  };
+  panel.addEventListener('touchstart', e => down(e.touches[0].clientX, e.touches[0].clientY), {passive: true});
+  panel.addEventListener('touchmove', e => move(e.touches[0].clientX, e.touches[0].clientY), {passive: true});
+  panel.addEventListener('touchend', up);
+  panel.addEventListener('touchcancel', () => panel.classList.remove('pressing'));
+  panel.addEventListener('mousedown', e => down(e.clientX, e.clientY));
+  panel.addEventListener('mousemove', e => { if (e.buttons) move(e.clientX, e.clientY); });
+  panel.addEventListener('mouseup', up);
+  panel.addEventListener('mouseleave', () => panel.classList.remove('pressing'));
+  panel.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); show(panel.dataset.go); } });
+  panel.addEventListener('contextmenu', e => e.preventDefault());
+});
+}
+const toast = document.getElementById('toast');
+function copyWeChat() {
+  const done = () => { toast.classList.add('show'); setTimeout(() => toast.classList.remove('show'), 1800); };
+  if (navigator.clipboard) navigator.clipboard.writeText('chrischang0410').then(done).catch(done);
+  else done();
+}
+document.getElementById('wechat-row').addEventListener('click', copyWeChat);
+document.getElementById('wechat-icon').addEventListener('click', copyWeChat);
+
+// Gallery lightbox (Works galleries only; homepage wall stays display-only)
+const lb=document.getElementById('lightbox'),lbImg=document.getElementById('lb-img'),lbCount=document.getElementById('lb-count');
+let lbList=[],lbIdx=0;
+function lbShow(i){lbIdx=(i+lbList.length)%lbList.length;lbImg.src=lbList[lbIdx];lbCount.textContent=(lbIdx+1)+' / '+lbList.length;
+  [lbIdx+1,lbIdx-1].forEach(j=>{const im=new Image();im.src=lbList[(j+lbList.length)%lbList.length];});}
+function lbOpen(list,i){lbList=list;lb.classList.add('open');document.body.classList.add('lb-lock');lbShow(i);}
+function lbClose(){lb.classList.remove('open');document.body.classList.remove('lb-lock');lbImg.removeAttribute('src');}
+function bindLightbox(){
+document.querySelectorAll('.gallery').forEach(gal=>{
+  const imgs=[...gal.querySelectorAll('.wall img')];
+  imgs.forEach((im,i)=>im.addEventListener('click',()=>lbOpen(imgs.map(x=>x.getAttribute('src')),i)));
+});
+}
+document.getElementById('lb-close').addEventListener('click',lbClose);
+document.getElementById('lb-prev').addEventListener('click',e=>{e.stopPropagation();lbShow(lbIdx-1);});
+document.getElementById('lb-next').addEventListener('click',e=>{e.stopPropagation();lbShow(lbIdx+1);});
+lb.addEventListener('click',e=>{if(e.target===lb)lbClose();});
+document.addEventListener('keydown',e=>{if(!lb.classList.contains('open'))return;
+  if(e.key==='Escape')lbClose();else if(e.key==='ArrowLeft')lbShow(lbIdx-1);else if(e.key==='ArrowRight')lbShow(lbIdx+1);});
+let lbTouchX=null;
+lb.addEventListener('touchstart',e=>{lbTouchX=e.touches[0].clientX;},{passive:true});
+lb.addEventListener('touchend',e=>{if(lbTouchX===null)return;const dx=e.changedTouches[0].clientX-lbTouchX;lbTouchX=null;
+  if(Math.abs(dx)>45)lbShow(lbIdx+(dx<0?1:-1));},{passive:true});
+
+// Render photos from data.json (managed via /admin)
+const CATS=[['sports','SPORTS','體育'],['music','MUSIC','音樂'],['portrait','PORTRAIT','人像'],['events','EVENTS','活動']];
+function figHTML(it,i,lazy){
+  const fc=it.figureClass?' class="'+it.figureClass+'"':'';
+  const ic=it.imgClass?' class="'+it.imgClass+'"':' class=""';
+  const lz=lazy?' loading="lazy"':'';
+  return '<figure'+fc+'><img'+ic+' src="'+it.src+'" alt="Chris Chang photography"'+lz+' decoding="async"></figure>';
+}
+function renderSite(data){
+  document.getElementById('home-wall').innerHTML=data.homepage.map((it,i)=>figHTML(it,i,i>=6)).join('\n');
+  document.getElementById('works-panels').innerHTML=CATS.map(([key,en,zh])=>{
+    const cov=data.covers[key]||{};
+    const cls=key==='events'?'panel panel-events':'panel';
+    return '<div class="'+cls+'" data-go="'+key+'" role="button" tabindex="0" aria-label="'+en+' '+zh+'">\n'
+      +'  <img src="'+cov.src+'" alt="'+en+'" loading="lazy" decoding="async" style="object-position:'+(cov.position||'center')+'">\n'
+      +'  <div class="overlay"><span class="ov-en">'+en+'</span><span class="ov-zh">'+zh+'</span></div>\n</div>';
+  }).join('\n');
+  CATS.forEach(([key])=>{
+    document.getElementById('wall-'+key).innerHTML=(data.categories[key]||[]).map(it=>figHTML(it,0,true)).join('\n');
+  });
+  bindPanels();bindLightbox();
+}
+fetch('data.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw new Error(r.status);return r.json();})
+  .then(renderSite)
+  .catch(()=>{document.getElementById('load-error').style.display='block';});
+const start = (location.hash || '#home').slice(1);
+show(document.getElementById('view-' + start) ? start : 'home');
+</script>
+</body>
+</html>

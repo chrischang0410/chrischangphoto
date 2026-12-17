@@ -1,0 +1,447 @@
+{
+  "homepage": [
+    {
+      "src": "sports/CHR06524.jpg"
+    },
+    {
+      "src": "music/CHR00178.jpg"
+    },
+    {
+      "src": "sports/CHR06923.jpg"
+    },
+    {
+      "src": "music/YII08849.jpg",
+      "figureClass": "land"
+    },
+    {
+      "src": "sports/CHR05119.jpg"
+    },
+    {
+      "src": "music/CH014393.jpg",
+      "figureClass": "land"
+    },
+    {
+      "src": "sports/CHR07047.jpg"
+    },
+    {
+      "src": "sports/c_15.jpg"
+    },
+    {
+      "src": "music/CHR00856.jpg"
+    },
+    {
+      "src": "sports/CHR06511.jpg"
+    },
+    {
+      "src": "music/CH014416.jpg",
+      "figureClass": "land"
+    },
+    {
+      "src": "sports/CHR06841.jpg"
+    },
+    {
+      "src": "music/CHR00424.jpg",
+      "imgClass": "crop-feet"
+    },
+    {
+      "src": "sports/CHR06991.jpg",
+      "imgClass": "crop-head"
+    },
+    {
+      "src": "sports/DSC_37.jpg"
+    },
+    {
+      "src": "music/YII08882.jpg",
+      "figureClass": "land"
+    },
+    {
+      "src": "sports/CHR06627.jpg"
+    },
+    {
+      "src": "music/CHR01563.jpg",
+      "figureClass": "tall",
+      "imgClass": "crop-feet"
+    },
+    {
+      "src": "sports/CHR07147.jpg"
+    },
+    {
+      "src": "music/CHR00086.jpg",
+      "figureClass": "land"
+    },
+    {
+      "src": "sports/CHR_95.jpg"
+    },
+    {
+      "src": "music/CH014420.jpg",
+      "figureClass": "land"
+    },
+    {
+      "src": "sports/c_13.jpg"
+    }
+  ],
+  "categories": {
+    "sports": [
+      {
+        "src": "sports/CHR05119.jpg"
+      },
+      {
+        "src": "sports/CHR05170.jpg"
+      },
+      {
+        "src": "sports/CHR05292.jpg"
+      },
+      {
+        "src": "sports/CHR06155.jpg"
+      },
+      {
+        "src": "sports/CHR06511.jpg"
+      },
+      {
+        "src": "sports/CHR06524.jpg"
+      },
+      {
+        "src": "sports/CHR06548.jpg"
+      },
+      {
+        "src": "sports/CHR06560.jpg"
+      },
+      {
+        "src": "sports/CHR06602.jpg"
+      },
+      {
+        "src": "sports/CHR06627.jpg"
+      },
+      {
+        "src": "sports/CHR06634.jpg"
+      },
+      {
+        "src": "sports/CHR06768.jpg"
+      },
+      {
+        "src": "sports/CHR06799.jpg"
+      },
+      {
+        "src": "sports/CHR06841.jpg"
+      },
+      {
+        "src": "sports/CHR06869.jpg"
+      },
+      {
+        "src": "sports/CHR06879.jpg"
+      },
+      {
+        "src": "sports/CHR06917.jpg"
+      },
+      {
+        "src": "sports/CHR06923.jpg"
+      },
+      {
+        "src": "sports/CHR06991.jpg"
+      },
+      {
+        "src": "sports/CHR07028.jpg"
+      },
+      {
+        "src": "sports/CHR07047.jpg"
+      },
+      {
+        "src": "sports/CHR07049.jpg"
+      },
+      {
+        "src": "sports/CHR07100.jpg"
+      },
+      {
+        "src": "sports/CHR07119.jpg"
+      },
+      {
+        "src": "sports/CHR07147.jpg"
+      },
+      {
+        "src": "sports/CHR_95.jpg"
+      },
+      {
+        "src": "sports/DSC_12.jpg"
+      },
+      {
+        "src": "sports/DSC_37.jpg"
+      },
+      {
+        "src": "sports/c_13.jpg"
+      },
+      {
+        "src": "sports/c_15.jpg"
+      }
+    ],
+    "music": [
+      {
+        "src": "music/28ABB7A5-C1DF-4805-83F1-A5528B4AECD2.jpg"
+      },
+      {
+        "src": "music/CH014393.jpg"
+      },
+      {
+        "src": "music/CH014402.jpg"
+      },
+      {
+        "src": "music/CH014413.jpg"
+      },
+      {
+        "src": "music/CH014416.jpg"
+      },
+      {
+        "src": "music/CH014420.jpg"
+      },
+      {
+        "src": "music/CHR00086.jpg"
+      },
+      {
+        "src": "music/CHR00178.jpg"
+      },
+      {
+        "src": "music/CHR00424.jpg"
+      },
+      {
+        "src": "music/CHR00794.jpg"
+      },
+      {
+        "src": "music/CHR00819.jpg"
+      },
+      {
+        "src": "music/CHR00856.jpg"
+      },
+      {
+        "src": "music/CHR01015.jpg"
+      },
+      {
+        "src": "music/CHR01336.jpg"
+      },
+      {
+        "src": "music/CHR01563.jpg"
+      },
+      {
+        "src": "music/CHR01616.jpg"
+      },
+      {
+        "src": "music/CHR01642-2.jpg"
+      },
+      {
+        "src": "music/CHR01712.jpg"
+      },
+      {
+        "src": "music/CHR03679.jpg"
+      },
+      {
+        "src": "music/CHR03684-2.jpg"
+      },
+      {
+        "src": "music/CHR06217.jpg"
+      },
+      {
+        "src": "music/CHR06848.jpg"
+      },
+      {
+        "src": "music/YII02374.jpg"
+      },
+      {
+        "src": "music/YII08849.jpg"
+      },
+      {
+        "src": "music/YII08882.jpg"
+      }
+    ],
+    "portrait": [
+      {
+        "src": "portrait/CHR00655-%E7%B7%A8%E8%BC%AF.jpg"
+      },
+      {
+        "src": "portrait/CHR00886-%E7%B7%A8%E8%BC%AF%E6%8B%B7%E8%B2%9D.jpg"
+      },
+      {
+        "src": "portrait/CHR00922-%E7%B7%A8%E8%BC%AF.jpg"
+      },
+      {
+        "src": "portrait/CHR03102.jpg"
+      },
+      {
+        "src": "portrait/CHR03112.jpg"
+      },
+      {
+        "src": "portrait/CHR04774.jpg"
+      },
+      {
+        "src": "portrait/CHR04956.jpg"
+      },
+      {
+        "src": "portrait/CHR05104.jpg"
+      },
+      {
+        "src": "portrait/CHR05170-%E7%B7%A8%E8%BC%AF.jpg"
+      },
+      {
+        "src": "portrait/CHR05174.jpg"
+      },
+      {
+        "src": "portrait/CHR05219-%E7%B7%A8%E8%BC%AF-2.jpg"
+      },
+      {
+        "src": "portrait/CHR05226.jpg"
+      },
+      {
+        "src": "portrait/CHR06828.jpg"
+      },
+      {
+        "src": "portrait/CHR06858.jpg"
+      },
+      {
+        "src": "portrait/CHR06869.jpg"
+      },
+      {
+        "src": "portrait/CHR08070-%E7%B7%A8%E8%BC%AF.jpg"
+      },
+      {
+        "src": "portrait/CHR08116.jpg"
+      },
+      {
+        "src": "portrait/CHR08125-%E7%B7%A8%E8%BC%AF.jpg"
+      },
+      {
+        "src": "portrait/CHR08736.jpg"
+      },
+      {
+        "src": "portrait/CHR09086-%E7%B7%A8%E8%BC%AF.jpg"
+      },
+      {
+        "src": "portrait/CHR09190-%E7%B7%A8%E8%BC%AF.jpg"
+      },
+      {
+        "src": "portrait/DSC00156.jpg"
+      },
+      {
+        "src": "portrait/DSC00173-%E7%B7%A8%E8%BC%AF.jpg"
+      },
+      {
+        "src": "portrait/DSC00207-%E7%B7%A8%E8%BC%AF.jpg"
+      },
+      {
+        "src": "portrait/DSC00220-%E7%B7%A8%E8%BC%AF.jpg"
+      },
+      {
+        "src": "portrait/DSC02387.jpg"
+      },
+      {
+        "src": "portrait/IMG_0492.jpg"
+      },
+      {
+        "src": "portrait/R0002677.jpg"
+      },
+      {
+        "src": "portrait/R0002698.jpg"
+      }
+    ],
+    "events": [
+      {
+        "src": "events/1CHR06889.jpg"
+      },
+      {
+        "src": "events/2CHR06932.jpg"
+      },
+      {
+        "src": "events/CHR00266.jpg"
+      },
+      {
+        "src": "events/CHR00298.jpg"
+      },
+      {
+        "src": "events/CHR01081.jpg"
+      },
+      {
+        "src": "events/CHR01556.jpg"
+      },
+      {
+        "src": "events/CHR02487.jpg"
+      },
+      {
+        "src": "events/CHR03750.jpg"
+      },
+      {
+        "src": "events/CHR05528.jpg"
+      },
+      {
+        "src": "events/CHR05565.jpg"
+      },
+      {
+        "src": "events/CHR05627-2.jpg"
+      },
+      {
+        "src": "events/CHR05633.jpg"
+      },
+      {
+        "src": "events/CHR05639.jpg"
+      },
+      {
+        "src": "events/CHR06625.jpg"
+      },
+      {
+        "src": "events/CHR06820.jpg"
+      },
+      {
+        "src": "events/CHR07328.jpg"
+      },
+      {
+        "src": "events/CHR07502.jpg"
+      },
+      {
+        "src": "events/CHR07996.jpg"
+      },
+      {
+        "src": "events/CHR08127.jpg"
+      },
+      {
+        "src": "events/CHR08309.jpg"
+      },
+      {
+        "src": "events/CHR08329.jpg"
+      },
+      {
+        "src": "events/YII00013.jpg"
+      },
+      {
+        "src": "events/YII00193.jpg"
+      },
+      {
+        "src": "events/YII00624.jpg"
+      },
+      {
+        "src": "events/YII09727-2.jpg"
+      },
+      {
+        "src": "events/pc_122.jpg"
+      },
+      {
+        "src": "events/pc_185.jpg"
+      },
+      {
+        "src": "events/pc_66.jpg"
+      }
+    ]
+  },
+  "covers": {
+    "sports": {
+      "src": "sports/c_13.jpg",
+      "position": "center"
+    },
+    "music": {
+      "src": "music/CHR00178.jpg",
+      "position": "center"
+    },
+    "portrait": {
+      "src": "portrait/DSC00156.jpg",
+      "position": "center 30%"
+    },
+    "events": {
+      "src": "events/CHR01081.jpg",
+      "position": "60% 78%"
+    }
+  }
+}
