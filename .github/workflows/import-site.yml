@@ -1,0 +1,21 @@
+name: Import site
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download and unpack site
+        run: |
+          curl -L -o /tmp/site.zip "https://muse.ai/files/1004041072796646/1210087401595509/h790qeqb67a46quwa392wxc9/chrischangphoto-cms.zip"
+          unzip -o /tmp/site.zip -d .
+          rm -f /tmp/site.zip
+      - name: Commit site files
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "Import portfolio site with admin" || echo "nothing to commit"
+          git push
